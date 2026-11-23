@@ -61,5 +61,3 @@ I used a bit of both onshape and fusion360. But here is image from onsahpe.
 | Soldering kit and tools, flux, solder | 1 | $13.99 | $13.99 | Only if needed | [Link](https://a.co/d/0jlPiiRH) |
 | **Project Total without soldering kit** | | | **$45.35** | | |
 | **Project Total with soldering kit** | | | **$59.34** | | |
-
-Onshape Link: https://cad.onshape.com/documents/0aff6fe35f9510e6fa8828e8/w/31160d7811d510a2e4875360/e/bf4022f82584262410f6731b?renderMode=0&uiState=6a84e180170a3f3dd4365e20
