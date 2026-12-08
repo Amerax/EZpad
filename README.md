@@ -47,6 +47,7 @@ Same to be said about the pcb. It is quite simple enough, not as many traces as 
 
 **Cad**
 Here is an image preview of the model. 
+
 <img width="413" height="224" alt="image" src="https://github.com/user-attachments/assets/62b48b1d-91ef-49ea-b7b9-a8ea12ad93d6" />
 
 
