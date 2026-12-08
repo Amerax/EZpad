@@ -46,8 +46,9 @@ Same to be said about the pcb. It is quite simple enough, not as many traces as 
 <img width="733" height="654" alt="pcb" src="https://github.com/user-attachments/assets/5db942be-8adc-42fa-a76f-fbe3c3af5ef3" />
 
 **Cad**
-I used a bit of both onshape and fusion360. But here is image from onsahpe. 
-<img width="1293" height="631" alt="cad" src="https://github.com/user-attachments/assets/59f41a05-8468-4905-852a-83aeca705ab2" />
+Here is an image preview of the model. 
+<img width="413" height="224" alt="image" src="https://github.com/user-attachments/assets/62b48b1d-91ef-49ea-b7b9-a8ea12ad93d6" />
+
 
 **BOM**
 
